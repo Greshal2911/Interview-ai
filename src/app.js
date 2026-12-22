@@ -4,6 +4,9 @@ const app = express()
 
 app.use(express.json())
 
-
+/*req all routes*/
+const authRouter = require("./routes/auth.routes")
+/*using all routes */
+app.use("/api/auth")
 
 module.exports = app
